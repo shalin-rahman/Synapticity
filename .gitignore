@@ -16,3 +16,4 @@ session_state.json
 # Local IDE settings
 .vscode/
 .idea/
+.claude/memory/
